@@ -1,0 +1,9 @@
+node_modules/
+dist/
+# Sesión de Instagram y datos locales: nunca al repo (es público)
+.ig-profile/
+data/
+accounts.txt
+config.local.json
+*.db
+*.db-*

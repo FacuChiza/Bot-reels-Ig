@@ -1,0 +1,25 @@
+{
+  "name": "bot-reels-ig",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Comenta en un reel de Instagram etiquetando cuentas, con ritmo y límites conservadores.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node --test dist/*.test.js",
+    "login": "npm run build && node --disable-warning=ExperimentalWarning dist/cli.js login",
+    "start": "npm run build && node --disable-warning=ExperimentalWarning dist/cli.js run",
+    "status": "npm run build && node --disable-warning=ExperimentalWarning dist/cli.js status"
+  },
+  "dependencies": {
+    "playwright": "^1.66.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "typescript": "^7.0.2"
+  }
+}

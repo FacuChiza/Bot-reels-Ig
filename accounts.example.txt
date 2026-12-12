@@ -1,0 +1,4 @@
+# Una cuenta por línea, con o sin @. Las líneas con # se ignoran.
+@amigo_uno
+amigo.dos
+amiga_tres

@@ -1,0 +1,29 @@
+{
+  "tagsPerComment": 2,
+  "maxPerHour": 15,
+  "maxPerDay": 60,
+  "minDelaySec": 90,
+  "maxDelaySec": 300,
+  "sessionMinutes": { "min": 30, "max": 60 },
+  "sessionBreakMinutes": { "min": 60, "max": 180 },
+  "activeHours": { "start": 9, "end": 23 },
+  "maxUsesPerAccountPerReel": 4,
+  "verifyEvery": 15,
+  "blockCooldownHours": 36,
+  "repeatBlockCooldownDays": 7,
+  "templates": [
+    "{tags}",
+    "{tags} 🙏",
+    "Participo! {tags}",
+    "{tags} ojalá ganemos",
+    "Vamos {tags} 🍀",
+    "{tags} suerte!",
+    "Me sumo {tags}",
+    "🤞 {tags}"
+  ],
+  "ownUsername": "",
+  "browserChannel": "chrome",
+  "profileDir": ".ig-profile",
+  "dbPath": "data/bot.db",
+  "accountsFile": "accounts.txt"
+}
